@@ -1,0 +1,269 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman,english]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[table]{xcolor}
+\usepackage{array}
+\usepackage{parskip}
+\usepackage{enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{HeaderBlueDark}{RGB}{70,110,170}
+\definecolor{RowBlueLight}{RGB}{235,243,255}
+\definecolor{RowBlueDark}{RGB}{220,233,250}
+\definecolor{SoftGray}{RGB}{90,90,90}
+
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.4em,itemsep=0.55em,topsep=0.4em}
+\linespread{1.06}
+
+\titleformat{\section}[block]
+{\Large\bfseries\color{HeaderBlueDark}}
+{}{0pt}{}
+\titlespacing{\section}{0pt}{1.3em}{0.8em}
+
+\newtcolorbox{taskbox}{enhanced,breakable,colback=white,colframe=HeaderBlueDark,boxrule=0.6pt,arc=1.5mm,left=2mm,right=2mm,top=1.5mm,bottom=1.5mm}
+
+\newtcolorbox{infobox}{enhanced,breakable,colback=RowBlueLight,colframe=RowBlueDark,boxrule=0.4pt,arc=1.5mm,left=2mm,right=2mm,top=1.5mm,bottom=1.5mm}
+
+\newcommand{\GermanText}[1]{\textbf{Deutsch: }#1\par}
+\newcommand{\EnglishText}[1]{{\small\color{SoftGray}\textbf{English: }#1\par}}
+
+\title{Schwache Verben\\[0.35em]\large\textnormal{Weak verbs}}
+\date{}
+\begin{document}
+\selectlanguage{ngerman}
+\maketitle
+
+\section{Grundregel \textnormal{(Basic rule)}}
+\begin{infobox}
+\GermanText{Schwache Verben bilden das Präteritum mit \textbf{-te} und das Partizip II mit \textbf{-t}. Der Stammvokal bleibt gleich. Bei bestimmten Stämmen wird ein zusätzliches \textbf{e} eingefügt: -ete, -et.}
+\EnglishText{Weak verbs form the simple past with \textbf{-te} and the past participle with \textbf{-t}. The stem vowel stays the same. Certain stems require an additional \textbf{e}: -ete, -et.}
+\end{infobox}
+\begin{taskbox}
+\GermanText{Den Verbstamm erhält man bei den meisten Verben, indem man die Infinitivendung -en entfernt: machen $\rightarrow$ mach-, lernen $\rightarrow$ lern-.}
+\EnglishText{For most verbs, the stem is obtained by removing the infinitive ending -en: machen $\rightarrow$ mach-, lernen $\rightarrow$ lern-.}
+\end{taskbox}
+
+\section{Konjugation \textnormal{(Conjugation)}}
+\GermanText{Das Beispiel \textbf{machen} zeigt die regelmäßigen Personalendungen im Präsens und Präteritum sowie die Bildung des Perfekts.}
+\EnglishText{The example \textbf{machen} shows the regular personal endings in the present and simple past, as well as the formation of the present perfect.}
+\renewcommand{\arraystretch}{1.5}
+\rowcolors{2}{RowBlueLight}{RowBlueDark}
+\begin{tabular}{>{\bfseries}l l l l}
+\rowcolor{HeaderBlueDark}
+\color{white}\textbf{Person} & \color{white}\shortstack[l]{\textbf{Präsens}\\{\footnotesize Present}} & \color{white}\shortstack[l]{\textbf{Präteritum}\\{\footnotesize Simple past}} & \color{white}\shortstack[l]{\textbf{Perfekt}\\{\footnotesize Present perfect}}\\
+ich & mach-e & mach-te & habe gemacht\\
+du & mach-st & mach-test & hast gemacht\\
+er/sie/es & mach-t & mach-te & hat gemacht\\
+wir & mach-en & mach-ten & haben gemacht\\
+ihr & mach-t & mach-tet & habt gemacht\\
+sie/Sie & mach-en & mach-ten & haben gemacht\\
+\end{tabular}
+
+\begin{taskbox}
+\GermanText{Ich lerne Deutsch. Gestern lernte ich Deutsch. Ich habe Deutsch gelernt.}
+\EnglishText{I am learning German. Yesterday I studied German. I have studied German.}
+\GermanText{Das Perfekt wird mit haben oder sein und dem Partizip II gebildet. Die meisten schwachen Verben verwenden haben; manche verwenden sein, z.\,B. reisen: Ich bin nach Graz gereist.}
+\EnglishText{The present perfect is formed with haben or sein and the past participle. Most weak verbs use haben; some use sein, e.g. reisen: I travelled to Graz.}
+\end{taskbox}
+
+\newpage
+\section{Besondere Endungen \textnormal{(Special endings)}}
+\begin{infobox}
+\GermanText{Endet der Stamm auf -t oder -d, steht vor bestimmten Personalendungen ein zusätzliches e: du arbeitest, er arbeitet, ihr arbeitet. Im Präteritum und Partizip II: arbeitete, gearbeitet.}
+\EnglishText{If the stem ends in -t or -d, an additional e appears before certain personal endings: du arbeitest, er arbeitet, ihr arbeitet. In the simple past and past participle: arbeitete, gearbeitet.}
+\GermanText{Das gilt auch bei manchen Konsonantenverbindungen mit -m oder -n, z.\,B. atmen und öffnen: atmete, geatmet; öffnete, geöffnet. Bei lernen ist kein zusätzliches e nötig.}
+\EnglishText{This also applies to certain consonant clusters ending in -m or -n, e.g. atmen and öffnen: atmete, geatmet; öffnete, geöffnet. Lernen does not need an additional e.}
+\GermanText{Nach -s, -ss, -ß, -z, -tz oder -x endet die zweite Person Singular im Präsens auf -t statt -st: du reist, du tanzt, du putzt.}
+\EnglishText{After -s, -ss, -ß, -z, -tz or -x, the second-person singular present ending is -t rather than -st: du reist, du tanzt, du putzt.}
+\end{infobox}
+
+\section{Partizip II und Vorsilben \textnormal{(Past participle and prefixes)}}
+\begin{taskbox}
+\GermanText{Bei einfachen Verben mit betonter erster Silbe: ge- + Stamm + -t/-et: kaufen $\rightarrow$ gekauft.}
+\EnglishText{For simple verbs with a stressed first syllable: ge- + stem + -t/-et: kaufen $\rightarrow$ gekauft.}
+\GermanText{Bei trennbaren Verben steht ge- normalerweise zwischen Vorsilbe und Stamm: einkaufen $\rightarrow$ eingekauft; aufräumen $\rightarrow$ aufgeräumt.}
+\EnglishText{With separable verbs, ge- normally goes between the prefix and stem: einkaufen $\rightarrow$ eingekauft; aufräumen $\rightarrow$ aufgeräumt.}
+\GermanText{Bei untrennbaren Vorsilben (be-, emp-, ent-, er-, ge-, miss-, ver-, zer-) und Verben auf -ieren steht kein zusätzliches ge-: besuchen $\rightarrow$ besucht; erklären $\rightarrow$ erklärt; studieren $\rightarrow$ studiert.}
+\EnglishText{With inseparable prefixes (be-, emp-, ent-, er-, ge-, miss-, ver-, zer-) and verbs ending in -ieren, no additional ge- is used: besuchen $\rightarrow$ besucht; erklären $\rightarrow$ erklärt; studieren $\rightarrow$ studiert.}
+\end{taskbox}
+
+\newpage
+\section{Häufige Beispiele \textnormal{(Common examples)}}
+\rowcolors{2}{RowBlueLight}{RowBlueDark}
+\begin{tabular}{>{\bfseries}l l l l}
+\rowcolor{HeaderBlueDark}
+\color{white}\textbf{Infinitiv} & \color{white}\shortstack[l]{\textbf{Präteritum}\\{\footnotesize Simple past}} & \color{white}\shortstack[l]{\textbf{Partizip II}\\{\footnotesize Past participle}} & \color{white}\textbf{English}\\
+machen & machte & gemacht & to do, make\\
+lernen & lernte & gelernt & to learn\\
+spielen & spielte & gespielt & to play\\
+fragen & fragte & gefragt & to ask\\
+arbeiten & arbeitete & gearbeitet & to work\\
+warten & wartete & gewartet & to wait\\
+reden & redete & geredet & to talk\\
+öffnen & öffnete & geöffnet & to open\\
+atmen & atmete & geatmet & to breathe\\
+reisen & reiste & gereist & to travel\\
+einkaufen & kaufte ein & eingekauft & to shop\\
+besuchen & besuchte & besucht & to visit\\
+studieren & studierte & studiert & to study\\
+\end{tabular}
+
+\section{Abgrenzung \textnormal{(Distinction)}}
+\begin{taskbox}
+\GermanText{Schwach: machen -- machte -- gemacht. Stark: gehen -- ging -- gegangen. Gemischt: denken -- dachte -- gedacht. Gemischte Verben haben schwache Endungen, aber eine Stammänderung.}
+\EnglishText{Weak: machen -- machte -- gemacht. Strong: gehen -- ging -- gegangen. Mixed: denken -- dachte -- gedacht. Mixed verbs have weak endings but a stem change.}
+\end{taskbox}
+
+\section{Merksatz \textnormal{(Key rule)}}
+\begin{infobox}
+\GermanText{\textbf{Schwache Verben:} gleicher Stammvokal, Präteritum mit -te/-ete, Partizip II mit -t/-et. Auf die Vorsilbe und das richtige Hilfsverb achten.}
+\EnglishText{\textbf{Weak verbs:} unchanged stem vowel, simple past with -te/-ete, past participle with -t/-et. Pay attention to the prefix and the correct auxiliary verb.}
+\end{infobox}
+
+\newpage
+\section{Weitere Stamm- und Endungsregeln \textnormal{(Further stem and ending rules)}}
+\begin{infobox}
+\GermanText{Bei Infinitiven auf -eln und -ern entfernt man nur -n, um den Stamm zu erhalten: sammeln $\rightarrow$ sammel-, ändern $\rightarrow$ änder-. In der ersten Person Singular fällt bei -eln das e vor l häufig weg: ich sammle (auch: ich sammele).}
+\EnglishText{For infinitives ending in -eln and -ern, remove only -n to obtain the stem: sammeln $\rightarrow$ sammel-, ändern $\rightarrow$ änder-. In the first-person singular of -eln verbs, the e before l is often omitted: ich sammle (also: ich sammele).}
+\GermanText{Die erste und dritte Person Plural enden bei diesen Verben auf -n: wir sammeln, sie ändern. Im Präteritum und Partizip II gelten die gewöhnlichen schwachen Endungen: sammelte, gesammelt; änderte, geändert.}
+\EnglishText{The first- and third-person plural forms of these verbs end in -n: wir sammeln, sie ändern. In the simple past and past participle, the usual weak endings apply: sammelte, gesammelt; änderte, geändert.}
+\GermanText{Das zusätzliche e vor -t oder -st wird auch bei Stämmen wie atm-, öffn-, rechn- und zeichn- benötigt. Nach Verbindungen wie -lm, -rm, -ln oder -rn ist es normalerweise nicht nötig: filmen, wärmen, lernen.}
+\EnglishText{The additional e before -t or -st is also required with stems such as atm-, öffn-, rechn- and zeichn-. After clusters such as -lm, -rm, -ln or -rn, it is normally unnecessary: filmen, wärmen, lernen.}
+\end{infobox}
+\rowcolors{2}{RowBlueLight}{RowBlueDark}
+\begin{tabular}{>{\bfseries}l l l l}
+\rowcolor{HeaderBlueDark}
+\color{white}\textbf{Infinitiv} & \color{white}\shortstack[l]{\textbf{Präsens}\\{\footnotesize Present (du)}} & \color{white}\shortstack[l]{\textbf{Präteritum}\\{\footnotesize Simple past (ich)}} & \color{white}\shortstack[l]{\textbf{Partizip II}\\{\footnotesize Past participle}}\\
+sammeln & sammelst & sammelte & gesammelt\\
+ändern & änderst & änderte & geändert\\
+rechnen & rechnest & rechnete & gerechnet\\
+zeichnen & zeichnest & zeichnete & gezeichnet\\
+filmen & filmst & filmte & gefilmt\\
+tanzen & tanzt & tanzte & getanzt\\
+\end{tabular}
+
+\section{Grenzen der ge-Regel \textnormal{(Limits of the ge rule)}}
+\begin{taskbox}
+\GermanText{Ein trennbares Verb mit einem Grundverb auf -ieren erhält kein ge-: einstudieren -- einstudiert. Auch einige Verben mit unbetonter erster Silbe wie prophezeien bilden das Partizip II ohne ge-: prophezeit. Entscheidend ist nicht allein, ob eine Vorsilbe vorhanden ist.}
+\EnglishText{A separable verb whose base verb ends in -ieren takes no ge-: einstudieren -- einstudiert. Some verbs with an unstressed first syllable, such as prophezeien, also form the past participle without ge-: prophezeit. The presence of a prefix alone is not decisive.}
+\end{taskbox}
+
+\newpage
+\section{Alle sechs Zeitformen \textnormal{(All six tenses)}}
+\GermanText{Die schwache Flexion bestimmt die einfachen Verbformen und das Partizip II. Die zusammengesetzten Zeitformen folgen den allgemeinen Regeln mit Hilfsverben.}
+\EnglishText{Weak inflection determines the simple verb forms and the past participle. Compound tenses follow the general rules with auxiliary verbs.}
+\rowcolors{2}{RowBlueLight}{RowBlueDark}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.0cm} l l}
+\rowcolor{HeaderBlueDark}
+\color{white}\shortstack[l]{\textbf{Zeitform}\\{\footnotesize Tense}} & \color{white}\textbf{machen (ich)} & \color{white}\textbf{reisen (ich)}\\
+Präsens (Present) & mache & reise\\
+Präteritum (Simple past) & machte & reiste\\
+Perfekt (Present perfect) & habe gemacht & bin gereist\\
+Plusquamperfekt (Past perfect) & hatte gemacht & war gereist\\
+Futur I (Future) & werde machen & werde reisen\\
+Futur II (Future perfect) & werde gemacht haben & werde gereist sein\\
+\end{tabular}
+
+\section{Konjunktiv und Imperativ \textnormal{(Subjunctive and imperative)}}
+\begin{taskbox}
+\GermanText{Der Konjunktiv I wird aus dem Präsensstamm gebildet. Bei machen: ich mache, du machest, er mache, wir machen, ihr machet, sie machen. Er wird insbesondere für indirekte Rede verwendet: Er sagt, er mache die Arbeit.}
+\EnglishText{Subjunctive I is formed from the present stem. With machen: ich mache, du machest, er mache, wir machen, ihr machet, sie machen. It is used especially in reported speech: He says that he is doing the work.}
+\GermanText{Der Konjunktiv II schwacher Verben ist in der Regel mit dem Präteritum identisch: ich machte, du machtest, er machte usw. Um eine irreale Bedeutung deutlich zu machen, benutzt man häufig würde + Infinitiv: Wenn ich Zeit hätte, würde ich mehr lernen.}
+\EnglishText{Subjunctive II of weak verbs is generally identical to the simple past: ich machte, du machtest, er machte, etc. To make an unreal meaning clear, würde + infinitive is often used: If I had time, I would study more.}
+\GermanText{In der indirekten Rede kann bei formaler Gleichheit von Konjunktiv I und Indikativ der Konjunktiv II oder die würde-Form als Ersatz dienen: Sie sagen, sie würden arbeiten.}
+\EnglishText{In reported speech, when subjunctive I and the indicative have the same form, subjunctive II or the würde form can serve as a substitute: They say that they are working.}
+\GermanText{Imperativ: Mach(e)! (du), Macht! (ihr), Machen Sie! (Sie). Bei Stämmen wie arbeit- und öffn- bleibt das e: Arbeite! Öffne!}
+\EnglishText{Imperative: Mach(e)! (informal singular), Macht! (informal plural), Machen Sie! (formal). With stems such as arbeit- and öffn-, the e is retained: Arbeite! Öffne!}
+\end{taskbox}
+
+\newpage
+\section{Weitere Verbformen und Satzbau \textnormal{(Other verb forms and sentence structure)}}
+\begin{taskbox}
+\GermanText{Partizip I: Infinitiv + d, z.\,B. lernend, arbeitend. Als Adjektiv erhält es die üblichen Adjektivendungen: ein lernendes Kind. Das Partizip II kann ebenfalls adjektivisch verwendet werden: die geöffnete Tür. Diese Regeln gelten nicht nur für schwache Verben.}
+\EnglishText{Present participle: infinitive + d, e.g. lernend, arbeitend. As an adjective, it takes the usual adjective endings: a child who is learning. The past participle can also be used adjectivally: the opened door. These rules are not restricted to weak verbs.}
+\GermanText{Bei einem trennbaren Verb wird die Vorsilbe im Hauptsatz abgetrennt, im Nebensatz dagegen mit der finiten Form zusammengeschrieben: Ich kaufe ein. Ich weiß, dass du einkaufst. Beim Infinitiv mit zu steht zu dazwischen: einzukaufen.}
+\EnglishText{With a separable verb, the prefix is separated in a main clause but written together with the finite form in a subordinate clause: I shop. I know that you shop. In the infinitive with zu, zu is inserted: einzukaufen.}
+\GermanText{Perfekt: Ich habe eingekauft. Nebensatz: Ich weiß, dass du eingekauft hast. Das Partizip II bleibt bei der Konjugation unverändert.}
+\EnglishText{Present perfect: I have shopped. Subordinate clause: I know that you have shopped. The past participle remains unchanged during conjugation.}
+\GermanText{Auch im Passiv gelten die normalen Regeln: Die Tür wird geöffnet (Vorgangspassiv); die Tür ist geöffnet (Zustandspassiv). Nicht jedes Verb lässt jede Passivform zu.}
+\EnglishText{The usual passive rules also apply: The door is being opened (process passive); the door is open (state passive). Not every verb allows every passive construction.}
+\end{taskbox}
+
+\section{Verbklasse, Hilfsverb und Rektion \textnormal{(Verb class, auxiliary and government)}}
+\begin{infobox}
+\GermanText{Die Verbklasse sagt nicht, welchen Kasus ein Verb verlangt, ob es reflexiv oder trennbar ist oder welches Hilfsverb es im Perfekt benötigt. Diese Eigenschaften muss man unabhängig voneinander lernen.}
+\EnglishText{The verb class does not determine the required grammatical case, whether a verb is reflexive or separable, or which auxiliary it takes in the present perfect. Learn these properties independently.}
+\GermanText{Beispiele: jemanden fragen (Akkusativ), jemandem danken (Dativ), auf jemanden warten (auf + Akkusativ), sich erinnern an etwas (an + Akkusativ). Reisen, wandern und landen bilden das Perfekt in ihrer üblichen Bewegungs- bzw. Zustandswechselbedeutung mit sein: ist gereist, ist gewandert, ist gelandet.}
+\EnglishText{Examples: to ask someone (accusative), to thank someone (dative), to wait for someone (auf + accusative), to remember something (an + accusative). In their usual movement or change-of-state meanings, reisen, wandern and landen form the present perfect with sein: ist gereist, ist gewandert, ist gelandet.}
+\end{infobox}
+
+\newpage
+\section{Schwache und starke Varianten \textnormal{(Weak and strong variants)}}
+\begin{taskbox}
+\GermanText{Bei manchen Verben hängt die Flexion von der Bedeutung und der Verwendung ab. Man kann nicht allein am Infinitiv erkennen, zu welcher Gruppe ein Verb gehört.}
+\EnglishText{For some verbs, inflection depends on meaning and usage. The infinitive alone does not always reveal the verb class.}
+\GermanText{\textbf{hängen:} Ich hängte das Bild an die Wand (schwach, etwas befestigen). Das Bild hing an der Wand (stark, sich in einer hängenden Position befinden). Partizip II: gehängt bzw. gehangen.}
+\EnglishText{\textbf{hängen:} I hung the picture on the wall (weak, to put something in a hanging position). The picture hung on the wall (strong, to be in a hanging position). Past participles: gehängt and gehangen, respectively.}
+\GermanText{\textbf{erschrecken:} Das Geräusch erschreckte mich (schwach, jemandem einen Schrecken einjagen). Ich erschrak (stark, einen Schrecken bekommen). Perfekt: hat mich erschreckt bzw. bin erschrocken.}
+\EnglishText{\textbf{erschrecken:} The noise frightened me (weak, to frighten someone). I was startled (strong, to become frightened). Present perfect: hat mich erschreckt and bin erschrocken, respectively.}
+\GermanText{Gemischte Verben wie kennen -- kannte -- gekannt und bringen -- brachte -- gebracht sind keine gewöhnlichen regelmäßigen schwachen Verben: Sie zeigen zwar die schwachen Endungen, aber auch einen Stammwechsel.}
+\EnglishText{Mixed verbs such as kennen -- kannte -- gekannt and bringen -- brachte -- gebracht are not ordinary regular weak verbs: they show weak endings but also a stem change.}
+\end{taskbox}
+\begin{infobox}
+\GermanText{Die schwache Konjugation ist im heutigen Deutsch produktiv: Neue Verben folgen meist diesem Muster, z.\,B. chatten -- chattete -- gechattet. Trotzdem sollte man bei unbekannten Verben die Stammformen und das Hilfsverb im Wörterbuch prüfen.}
+\EnglishText{Weak conjugation is productive in modern German: new verbs usually follow this pattern, e.g. chatten -- chattete -- gechattet. Nevertheless, check the principal parts and auxiliary of unfamiliar verbs in a dictionary.}
+\end{infobox}
+
+\section{Typische Fehler \textnormal{(Common mistakes)}}
+\rowcolors{2}{RowBlueLight}{RowBlueDark}
+\begin{tabular}{l l l}
+\rowcolor{HeaderBlueDark}
+\color{white}\shortstack[l]{\textbf{Falsch}\\{\footnotesize Incorrect}} & \color{white}\shortstack[l]{\textbf{Richtig}\\{\footnotesize Correct}} & \color{white}\textbf{English}\\
+du arbeitst & du arbeitest & you work\\
+du tanzst & du tanzt & you dance\\
+ich arbeitte & ich arbeitete & I worked\\
+ich habe gearbeit & ich habe gearbeitet & I have worked\\
+ich habe gestudiert & ich habe studiert & I have studied\\
+ich habe gebesucht & ich habe besucht & I have visited\\
+ich habe geeinkauft & ich habe eingekauft & I have shopped\\
+ich bin gelernt & ich habe gelernt & I have learned\\
+\end{tabular}
+
+\newpage
+\section{Übungen \textnormal{(Exercises)}}
+\begin{taskbox}
+\GermanText{Ergänzen Sie die richtige Verbform und prüfen Sie anschließend die Lösungen.}
+\EnglishText{Fill in the correct verb form and then check the solutions.}
+\begin{enumerate}
+\item Du \rule{2.6cm}{0.4pt} heute lange. (arbeiten, Präsens)\\{\small\color{SoftGray}You are working long hours today.}
+\item Gestern \rule{2.6cm}{0.4pt} wir die Tür. (öffnen, Präteritum)\\{\small\color{SoftGray}Yesterday we opened the door.}
+\item Ich habe an der Universität \rule{2.6cm}{0.4pt}. (studieren, Partizip II)\\{\small\color{SoftGray}I studied at university.}
+\item Sie ist nach Wien \rule{2.6cm}{0.4pt}. (reisen, Partizip II)\\{\small\color{SoftGray}She travelled to Vienna.}
+\item Er versucht, heute \rule{2.6cm}{0.4pt}. (einkaufen, Infinitiv mit zu)\\{\small\color{SoftGray}He is trying to shop today.}
+\item Du \rule{2.6cm}{0.4pt} gern. (tanzen, Präsens)\\{\small\color{SoftGray}You like dancing.}
+\item Ich \rule{2.6cm}{0.4pt} Briefmarken. (sammeln, Präsens)\\{\small\color{SoftGray}I collect stamps.}
+\item Wenn ich Zeit hätte, \rule{2.6cm}{0.4pt} ich mehr lernen. (würde-Form)\\{\small\color{SoftGray}If I had time, I would study more.}
+\end{enumerate}
+\end{taskbox}
+
+\section{Lösungen \textnormal{(Answers)}}
+\begin{infobox}
+1. arbeitest;\quad 2. öffneten;\quad 3. studiert;\quad 4. gereist;\\
+5. einzukaufen;\quad 6. tanzt;\quad 7. sammle (auch: sammele);\quad 8. würde.
+\end{infobox}
+\section{Lernstrategie \textnormal{(Study strategy)}}
+\begin{taskbox}
+\GermanText{Lernen Sie für jedes neue Verb den Infinitiv, die dritte Person Singular im Präsens, das Präteritum, das Partizip II, das Hilfsverb und die Rektion. Beispiel: warten -- wartet -- wartete -- gewartet -- haben -- auf + Akkusativ. So können Sie auch schwache Verben mit besonderen Endungen korrekt verwenden.}
+\EnglishText{For each new verb, learn the infinitive, third-person singular present, simple past, past participle, auxiliary, and government. Example: warten -- wartet -- wartete -- gewartet -- haben -- auf + accusative. This also helps you use weak verbs with special endings correctly.}
+\end{taskbox}
+
+\end{document}
+
