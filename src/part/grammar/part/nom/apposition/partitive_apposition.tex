@@ -1,0 +1,201 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman,english]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage{enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{HeaderBlueDark}{RGB}{70,110,170}
+\definecolor{RowBlueLight}{RGB}{235,243,255}
+\definecolor{RowBlueDark}{RGB}{220,233,250}
+\definecolor{SoftGray}{RGB}{90,90,90}
+
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.4em,itemsep=0.55em,topsep=0.4em}
+\linespread{1.06}
+
+\titleformat{\section}[block]
+{\Large\bfseries\color{HeaderBlueDark}}
+{}{0pt}{}
+\titlespacing{\section}{0pt}{1.3em}{0.8em}
+
+\newtcolorbox{taskbox}{enhanced,breakable,colback=white,colframe=HeaderBlueDark,boxrule=0.6pt,arc=1.5mm,left=2mm,right=2mm,top=1.5mm,bottom=1.5mm}
+
+\newtcolorbox{infobox}{enhanced,breakable,colback=RowBlueLight,colframe=RowBlueDark,boxrule=0.4pt,arc=1.5mm,left=2mm,right=2mm,top=1.5mm,bottom=1.5mm}
+
+\newcommand{\GermanText}[1]{\textbf{Deutsch: }#1\par}
+\newcommand{\EnglishText}[1]{{\small\color{SoftGray}\textbf{English: }#1\par}}
+
+\newcommand{\ExampleItem}[2]{\item \textbf{#1}\\{\small\color{SoftGray}#2}}
+\title{Partitive Apposition und Maßkonstruktionen\\[0.35em]\large\textnormal{Partitive apposition and quantity constructions}}
+\date{}
+
+\begin{document}
+\selectlanguage{ngerman}
+\maketitle
+
+\section{Grundprinzip (Basic principle)}
+\begin{infobox}
+\GermanText{In einer Maßkonstruktion bestimmt ein Mengen- oder Maßausdruck, wie viel von einem Stoff oder wie viele Dinge gemeint sind. Das nachfolgende Nomen steht häufig ohne Artikel und ohne Präposition. Diese enge nominale Verbindung wird auch als partitive Apposition beschrieben; die grammatische Terminologie variiert.}
+\EnglishText{In a quantity construction, a quantity or measurement expression indicates how much of a substance or how many items are meant. The following noun often has no article or preposition. This close nominal construction is also described as partitive apposition; grammatical terminology varies.}
+\end{infobox}
+
+\begin{taskbox}
+\GermanText{\textbf{Artikel/Zahlwort + Mengen- oder Maßwort + Nomen}}
+\EnglishText{Article/number + quantity or measurement word + noun}
+\begin{itemize}
+  \ExampleItem{ein Stück Kuchen}{a piece of cake}
+  \ExampleItem{ein Glas Wasser}{a glass of water}
+  \ExampleItem{eine Tasse Kaffee}{a cup of coffee}
+  \ExampleItem{eine Scheibe Brot}{a slice of bread}
+  \ExampleItem{zwei Kilo Reis}{two kilograms of rice}
+  \ExampleItem{eine Handvoll Nüsse}{a handful of nuts}
+\end{itemize}
+\end{taskbox}
+
+\GermanText{Im Englischen steht hier meistens \emph{of}. Im Deutschen benötigt man in dieser Konstruktion kein entsprechendes Wort. Zwischen den beiden Bestandteilen steht kein Komma.}
+\EnglishText{English normally uses \emph{of} here. German does not need an equivalent word in this construction. No comma separates the two elements.}
+
+\newpage
+\section{Kasus und Adjektivdeklination (Case and adjective declension)}
+\begin{infobox}
+\GermanText{Der Kasus der gesamten Nominalphrase hängt von ihrer Funktion im Satz oder von einer Präposition ab. Der Artikel vor dem Maßwort zeigt den Kasus. Das unbegleitete Stoffnomen bleibt dabei normalerweise ohne sichtbare Kasusendung.}
+\EnglishText{The case of the whole noun phrase depends on its function in the sentence or on a preposition. The article before the measurement noun shows the case. The unmodified substance noun normally has no visible case ending in this construction.}
+\end{infobox}
+\begin{taskbox}
+\begin{itemize}
+\ExampleItem{Nominativ: Ein Stück Kuchen liegt auf dem Teller.}{A piece of cake is on the plate.}
+\ExampleItem{Akkusativ: Ich aß ein Stück Kuchen.}{I ate a piece of cake.}
+\ExampleItem{Dativ: Er kam mit einem Stück Kuchen zurück.}{He came back with a piece of cake.}
+\ExampleItem{Genitiv: Der Preis eines Stücks Kuchen ist gestiegen.}{The price of a piece of cake has increased.}
+\end{itemize}
+\end{taskbox}
+\GermanText{Steht vor dem zweiten Nomen ein Adjektiv, kann es in der üblichen appositiven Konstruktion den Kasus der gesamten Nominalphrase zeigen. Ohne Artikel erhält es die entsprechende starke Endung.}
+\EnglishText{When an adjective precedes the second noun, it can show the case of the whole noun phrase in the usual appositional construction. Without an article, it takes the corresponding strong ending.}
+
+\begin{taskbox}
+\begin{itemize}
+\ExampleItem{ein Glas kaltes Wasser (Nom./Akk.)}{a glass of cold water}
+\ExampleItem{mit einem Glas kaltem Wasser (Dat.)}{with a glass of cold water}
+\ExampleItem{ein Stück frischer Kuchen (Nom.)}{a piece of fresh cake}
+\ExampleItem{Ich esse ein Stück frischen Kuchen (Akk.).}{I eat a piece of fresh cake.}
+\ExampleItem{mit einem Stück frischem Kuchen (Dat.)}{with a piece of fresh cake}
+\end{itemize}
+\end{taskbox}
+\GermanText{Alternativ ist besonders in schriftlicher Sprache ein Genitivattribut möglich: \textbf{ein Glas kalten Wassers}, \textbf{ein Stück frischen Kuchens}. Nicht jedes Muster ist im Alltag gleich häufig.}
+\EnglishText{Alternatively, a genitive attribute is possible, particularly in written language. Not every pattern is equally common in everyday speech.}
+
+\newpage
+\section{Ein Teil einer bestimmten Menge (A part of a particular quantity)}
+\begin{taskbox}
+\GermanText{\textbf{Ohne Präposition:} ein Stück Kuchen. Die Art des Essens wird genannt; eine bestimmte Ausgangsmenge muss nicht vorausgesetzt werden.}
+\EnglishText{Without a preposition: a piece of cake. The kind of food is identified; no particular source quantity needs to be assumed.}
+\begin{itemize}\ExampleItem{Ich aß ein Stück Kuchen.}{I ate a piece of cake.}\end{itemize}
+\end{taskbox}
+\begin{taskbox}
+\GermanText{\textbf{Mit von + Dativ:} ein Stück von dem Kuchen (= ein Stück vom Kuchen). Wenn der ganze Kuchen identifiziert ist, drückt die von-Phrase ausdrücklich die Teil-Ganzes-Beziehung aus. Auch ein Stück von einem Kuchen ist grammatisch möglich, wenn eine unbestimmte Ausgangsmenge gemeint ist.}
+\EnglishText{With von + dative: a piece of the cake. When the whole cake is identified, the von-phrase explicitly expresses the part-whole relationship. A piece from a cake is also grammatically possible when the source is indefinite.}
+\begin{itemize}
+\ExampleItem{Ich aß ein Stück vom Kuchen.}{I ate a piece of the cake.}
+\ExampleItem{Sie trank einen Teil von dem Wasser.}{She drank some of that water.}
+\ExampleItem{Drei von den zehn Äpfeln waren grün.}{Three of the ten apples were green.}
+\end{itemize}
+\end{taskbox}
+\begin{taskbox}
+\GermanText{\textbf{Mit Genitiv:} ein Stück des Kuchens. Das Genitivattribut bezeichnet hier ebenfalls das Ganze, von dem ein Teil gemeint ist. Diese Form ist oft schriftsprachlicher.}
+\EnglishText{With the genitive: a piece of the cake. The genitive attribute likewise indicates the whole of which a part is meant. This form is often more typical of written language.}
+\begin{itemize}
+\ExampleItem{Ich aß ein Stück des Kuchens.}{I ate a piece of the cake.}
+\ExampleItem{Ein Teil der Gäste ging bereits.}{Some of the guests had already left.}
+\end{itemize}
+\end{taskbox}
+
+\newpage
+\section{Weitere Mengenformen (Other quantity forms)}
+\begin{taskbox}
+\GermanText{\textbf{Stoffe und zählbare Nomen:} Stoffnamen stehen meist im Singular; zählbare Gegenstände können im artikellosen Plural stehen.}
+\EnglishText{Substances and countable nouns: substance nouns usually occur in the singular; countable things can occur in the plural without an article.}
+\begin{itemize}
+\ExampleItem{ein Liter Milch; ein Pfund Mehl}{one litre of milk; one pound of flour}
+\ExampleItem{ein Kilo Äpfel; ein Dutzend Eier}{one kilogram of apples; a dozen eggs}
+\ExampleItem{eine Handvoll Münzen; eine Schachtel Stifte}{a handful of coins; a box of pens}
+\end{itemize}
+\end{taskbox}
+
+\begin{taskbox}
+\GermanText{\textbf{Plural der Mengenangabe:} Bei bestimmten Einheiten steht nach Zahlen häufig eine unveränderte Form: zwei Kilo, drei Liter, vier Stück. Andere Mengenwörter haben einen gewöhnlichen Plural: zwei Tassen, drei Flaschen, vier Scheiben. Bei Stück sind je nach Konstruktion sowohl drei Stück Kuchen als auch drei Stücke Kuchen möglich.}
+\EnglishText{Plural of the quantity expression: some units often remain unchanged after numerals. Other quantity nouns have an ordinary plural. Both drei Stück Kuchen and drei Stücke Kuchen are possible, depending on the construction.}
+\begin{itemize}
+\ExampleItem{Zwei Liter Milch reichen aus.}{Two litres of milk are enough.}
+\ExampleItem{Eine Flasche Wasser steht auf dem Tisch.}{A bottle of water is on the table.}
+\ExampleItem{Drei Flaschen Wasser stehen auf dem Tisch.}{Three bottles of water are on the table.}
+\end{itemize}
+\end{taskbox}
+\begin{infobox}
+\GermanText{\textbf{Ein Paar vs.\ ein paar:} Das großgeschriebene Paar ist ein Nomen und bezeichnet meistens zwei zusammengehörende Gegenstände. Das kleingeschriebene paar bedeutet einige.}
+\EnglishText{Ein Paar versus ein paar: capitalized Paar is a noun and usually denotes two matching items. Lowercase paar means a few.}
+\begin{itemize}
+\ExampleItem{ein Paar Schuhe}{a pair of shoes}
+\ExampleItem{ein paar Schuhe}{a few shoes}
+\end{itemize}
+\end{infobox}
+
+\newpage
+\section{Maßkonstruktion oder Kompositum? (Quantity construction or compound?)}
+\begin{taskbox}
+\GermanText{Ein Kompositum verbindet mehrere Wörter zu einem neuen Nomen. Es wird zusammengeschrieben, und das letzte Nomen bestimmt das Genus. Eine Maßkonstruktion besteht dagegen aus mehreren getrennten Wörtern.}
+\EnglishText{A compound combines words into one new noun. It is written as one word, and the final noun determines its gender. A quantity construction consists of separate words.}
+\begin{itemize}
+\ExampleItem{ein Stück Kuchen = ein Kuchenstück}{a piece of cake}
+\ExampleItem{eine Scheibe Brot = eine Brotscheibe}{a slice of bread}
+\ExampleItem{ein Glas Wasser = eine Portion Wasser in einem Glas}{a glass of water}
+\ExampleItem{ein Wasserglas}{a glass intended for water (possibly empty)}
+\end{itemize}
+\end{taskbox}
+\GermanText{Ein Stück Kuchen und ein Kuchenstück sind beide grammatisch korrekt. Die erste Form nennt die Menge besonders transparent; das Kompositum benennt den Gegenstand. Achtung: Nicht alle Komposita haben genau dieselbe Bedeutung wie die entsprechende Maßkonstruktion.}
+\EnglishText{Both ein Stück Kuchen and ein Kuchenstück are grammatical. The first is particularly explicit about the quantity; the compound names the object. Note that not all compounds mean exactly the same thing as the corresponding quantity construction.}
+
+\section{Kurztest (Quick test)}
+\begin{taskbox}
+\GermanText{Ergänzen Sie die fehlenden Wörter oder Endungen.}
+\EnglishText{Complete the missing words or endings.}
+\begin{enumerate}
+\item Ich trinke ein Glas \rule{2.1cm}{0.4pt}. (water)
+\item Ich esse ein Stück frisch\rule{0.8cm}{0.4pt} Kuchen.
+\item Ich komme mit einem Glas kalt\rule{0.8cm}{0.4pt} Wasser.
+\item Ich esse ein Stück \rule{2cm}{0.4pt} Kuchen. (of the cake, mit von)
+\item Sie kauft zwei \rule{2cm}{0.4pt} Milch. (litres)
+\end{enumerate}
+\end{taskbox}
+\begin{infobox}
+\GermanText{\textbf{Lösungen:} 1. Wasser;\; 2. frischen;\; 3. kaltem;\; 4. vom;\; 5. Liter.}
+\EnglishText{Answers: water; fresh (accusative); cold (dative); of the; litres.}
+\end{infobox}
+
+\newpage
+\section{Merksätze und Quellen (Key rules and sources)}
+\begin{infobox}
+\begin{itemize}
+\ExampleItem{Menge + Nomen: ein Stück Kuchen.}{Quantity + noun: a piece of cake; no von is required.}
+\ExampleItem{Teil eines bestimmten Ganzen: ein Stück vom Kuchen / des Kuchens.}{Part of a specific whole: a piece of the cake.}
+\ExampleItem{Bei von steht immer der Dativ.}{Von always governs the dative.}
+\ExampleItem{Adjektiv + Stoffname: mit einem Glas kaltem Wasser.}{Adjective + substance noun: with a glass of cold water.}
+\ExampleItem{Kompositum: ein Kuchenstück.}{Compound: a piece of cake.}
+\end{itemize}
+\end{infobox}
+\GermanText{Vertiefung: Leibniz-Institut für Deutsche Sprache (IDS), grammis.}
+\EnglishText{Further reading: Leibniz Institute for the German Language (IDS), grammis.}
+\begin{itemize}
+\item \href{https://grammis.ids-mannheim.de/fragen/29}{Ein Glas Wein oder ein Glas Weines? -- Maßkonstruktionen}\\{\small\color{SoftGray}A glass of wine or a genitive attribute? Quantity constructions.}
+\item \href{https://grammis.ids-mannheim.de/kontrastive-grammatik/3668}{Flexion bei erweiterten Nominalphrasen -- Maßkonstruktionen}\\{\small\color{SoftGray}Inflection in expanded noun phrases -- quantity constructions.}
+\end{itemize}
+\end{document}
+
